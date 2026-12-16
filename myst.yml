@@ -8,6 +8,8 @@ project:
   # authors: []
   github: https://github.com/phillanglois/Algo-Prog
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+  settings:
+    frontmatter_substitutions: true
 site:
   template: book-theme
   # options:

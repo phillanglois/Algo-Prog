@@ -31,6 +31,7 @@ build:
     # run jupyter-book via uv
     - uv run jupyter-book clean --all -y
     - export BASE_URL=""
+    - uv run python update_reading_time.py
     - uv run jupyter-book build --html
   artifacts:
     paths:
