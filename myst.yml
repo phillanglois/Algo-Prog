@@ -2,14 +2,45 @@
 version: 1
 project:
   id: 56367233-b5e9-4aff-905c-561271a83500
-  # title:
+  title: Algorithmique et Programmation 2
   # description:
   # keywords: []
-  # authors: []
+  authors: [PhL]
   github: https://github.com/phillanglois/Algo-Prog
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
   settings:
     frontmatter_substitutions: true
+  toc:
+    - file: README
+    - title: Présentation
+      children:
+        - file: cm/0-presentation
+        - file: cm/0a-competences
+    - title: Chapitres
+      children:
+        - file: cm/1-fonctions
+        - file: cm/1b-fonctions-exemple
+        - file: cm/6-recursivite
+        - file: cm/8-rechercher
+        - file: cm/4-complexite2025
+        - file: cm/10-trier2025
+        - file: cm/5-types_composes
+        - file: cm/3-ES-fichiers
+        - file: cm/9-ES-formats
+        - file: cm/7-fonctions-avancees
+    - title: Compléments
+      children:
+        - file: cm/01-synthese-s1
+        - file: cm/a0-boucles-avancees
+        - file: cm/11-modules-utiles
+        - file: cm/a1-booleens
+        - file: cm/a2-ndarray
+    - title: TD 
+      children:
+        - file: td/prealable-td
+        - file: td/td1
+        - file: td/td2   
+        - file: td/td3   
 site:
   template: book-theme
   # options:
