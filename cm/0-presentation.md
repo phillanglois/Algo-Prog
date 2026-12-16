@@ -1,5 +1,5 @@
 (ch:intro)=
-# Algo Prog en 2026
+# Algo Prog 2 en 2027
 
 Mis à jour : {sub-ref}`today`, lecture : {sub-ref}`wordcount-minutes` minutes minimum, PhL.
 
@@ -15,18 +15,18 @@ Mis à jour : {sub-ref}`today`, lecture : {sub-ref}`wordcount-minutes` minutes m
 - Les [supports du CM](https://phillanglois.github.io/Algo-Prog/bonjour.html) régulièrement mis à jour.
 - Les autres ressources sont sur l'espace moodle de cet enseignement.
 
-### Saison 2026
+### Saison 2027
 
-- 16 séances de CM, 1.5h : 1 séance/semaine, 2 les trois premières semaines
+- 16 séances de CM, 1.5h : 1 séance/semaine, 2 les deux premières semaines puis avant les vacances d'hiver
 - 13 séances de TD-TP, 3h : 1 séance/semaine 
-- chargés de TD : David Parello (TD1), Nassima Haroune (TD2), Ph. Langlois (TD3), Laurent Zamo (TD4)
+- chargés de TD : David Parello (TD1), Omar Ghannou (TD2), Ph. Langlois (TD3), Laurent Zamo (TD4)
 
 
 ### Contrôle de connaissances et dates importantes
 
 CC : contrôle "dit" continu, CT contrôle "dit" terminal
 
-```{Warning}
+```{warning}
 **Note UE = CC1/4 + CC2/4 + CT/2**
 ```
 
@@ -46,9 +46,9 @@ CC : contrôle "dit" continu, CT contrôle "dit" terminal
 
 ### CM
 
-```{warning}
+:::{important}
 Le CM est **essentiel** à la compréhension globale de l'UE issue de l'articulation de toutes les notions traitées.
-```
+:::
 
 Une séance de CM de deux heures = deux séquences d'une heure organisées comme suit :
 
@@ -105,7 +105,7 @@ Visez deux résultats :
 
 **Contrat**
 
-- feuilles de TD en 2 parties : O10 et 020
+- feuilles de TD en 2 parties : O10 et O20
 - tous les sujets notés comportent au moins 10 points de niveau O10 
 
 **Comment choisir son niveau d'objectif ?**
@@ -169,7 +169,7 @@ _Utiliser les notebooks Jupyter_
    1. [Installer un environnement python](#travailler-en-python) : **fortement conseillé en L1 Informatique**
    2. Utiliser [http://basthon.fr](basthon) : un environnement python très complet avec jupyter notebook   
 
-:::{Important}
+:::{important}
 Installer une distribution récente [Anaconda](https://www.anaconda.com/products/individual)  (python $\ge$ 3.11).  
 :::
 
@@ -330,7 +330,7 @@ Des ressources présentées en annexe du support de cours pourront être exploit
 (envir-machine)=
 ## Travailler en python
 
-:::{ATTENTION}
+:::{attention}
 **Problème entre Windows, votre dossier réseau et jupyter en salles informatique**
 
 *Sous windows*
